@@ -458,7 +458,7 @@ function App() {
       <header className="site-nav">
         <div className="site-brand">
           <a className="logo" href="#top" translate="no">
-            POLI<span>ART</span>
+            EMPR<span>ESA X</span>
           </a>
         </div>
         <nav aria-label="Principal">
