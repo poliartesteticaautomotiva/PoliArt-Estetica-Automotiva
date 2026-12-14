@@ -100,8 +100,8 @@ const packages = services.map((service, index) => {
     note: service.blurb,
   };
 });
-// ATENÇÃO: depoimentos de EXEMPLO. Substituir por avaliações REAIS de clientes da PoliArt (ex.: Google) antes de publicar.
-// ATENÇÃO: depoimentos de EXEMPLO. Substituir por avaliações REAIS de clientes da PoliArt (ex.: Google) antes de publicar.
+// ATENÇÃO: depoimentos de EXEMPLO. Substituir por avaliações REAIS de clientes da Empresa x (ex.: Google) antes de publicar.
+// ATENÇÃO: depoimentos de EXEMPLO. Substituir por avaliações REAIS de clientes da Empresa x (ex.: Google) antes de publicar.
 const testimonials = [
   {
     id: 1,
@@ -264,7 +264,7 @@ const ctaImage = "/image/hero.jpg";
 
 const sizes = [{label: "Hatch / Compacto"}, {label: "Sedan"}, {label: "SUV / Picape"}, {label: "Van / 7 lugares"}];
 
-// ATENÇÃO: valores PROVISÓRIOS de exemplo. Substituir pelos números reais da PoliArt antes de publicar.
+// ATENÇÃO: valores PROVISÓRIOS de exemplo. Substituir pelos números reais da Empresa x antes de publicar.
 const stats = [
   {value: 800, max: 1000, prefix: "", suffix: "+", decimals: 0, label: "Carros atendidos"},
   {value: 4.9, max: 5, prefix: "", suffix: "/5", decimals: 1, label: "Avaliação média"},
@@ -485,12 +485,12 @@ function App() {
           />
           <div className="hero-shade" />
           <div className="hero-content">
-            <p className="eyebrow">POLIART · ESTÉTICA AUTOMOTIVA</p>
+            <p className="eyebrow">Empresa x · ESTÉTICA AUTOMOTIVA</p>
             <MultiCursorTitle />
           </div>
           <div className="hero-caption">
             <span>
-              Rua Floriano Peixoto, 212 / Centro
+              Rua Jaboticabal, 123 / Centro
               <br />
               Jaboticabal — SP (Fundo)
             </span>
@@ -648,10 +648,10 @@ function App() {
         </section>
         <section className="sensory section-pad" aria-labelledby="sensory-label">
           <p className="section-label" id="sensory-label">
-            A EXPERIÊNCIA POLIART
+            A EXPERIÊNCIA Empresa x
           </p>
           {render(KineticScrollFill, {
-            text: "Mais brilho. Mais proteção. Mais *PoliArt.*",
+            text: "Mais brilho. Mais proteção. Mais *Empresa x.*",
             size: "clamp(40px, 6.4vw, 92px)",
             lineHeight: 1,
             tracking: 0.01,
@@ -661,7 +661,7 @@ function App() {
           })}
           <div className="sensory-tread">
             {render(VantaTread, {
-              text: "POLIART · ESTÉTICA AUTOMOTIVA · POLIART · ESTÉTICA AUTOMOTIVA ·",
+              text: "Empresa x · ESTÉTICA AUTOMOTIVA · Empresa x · ESTÉTICA AUTOMOTIVA ·",
               rubber: "#000",
               groove: "#303030",
               textColor: "#a31213",
@@ -752,18 +752,18 @@ function App() {
             <p className="footer-title">Seguir</p>
             <ul>
               <li>
-                <a href="https://www.instagram.com/_poliart_/" target="_blank" rel="noopener noreferrer">
-                  @_poliart_ ↗
+                <a href="https://www.instagram.com/_Empresa x_/" target="_blank" rel="noopener noreferrer">
+                  @_Empresa x_ ↗
                 </a>
               </li>
             </ul>
           </div>
         </div>
-        <a className="footer-wordmark" href="#top" aria-label="PoliArt, voltar ao topo" translate="no">
+        <a className="footer-wordmark" href="#top" aria-label="Empresa x, voltar ao topo" translate="no">
           POLI<span>ART</span>
         </a>
         <div className="footer-base">
-          <span>© 2026 POLIART · JABOTICABAL — SP</span>
+          <span>© 2026 Empresa x · JABOTICABAL — SP</span>
           <a href="https://www.instagram.com/bms_trafego/" target="_blank" rel="noopener noreferrer">
             Design by BMS · @bms_trafego ↗
           </a>
