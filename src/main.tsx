@@ -733,7 +733,7 @@ function App() {
             <ul>
               <li>
                 <a href="https://wa.me/5516999756680" target="_blank" rel="noopener noreferrer">
-                  (16) 99975-6680
+                  (16) 99999-0000
                 </a>
               </li>
             </ul>
@@ -741,9 +741,9 @@ function App() {
           <div>
             <p className="footer-title">Estúdio</p>
             <address>
-              Floriano Peixoto, 212
+              Rua Jaboticabal, 123
               <br />
-              Centro, Jaboticabal — SP (Fundo)
+              Bairro, cidade
               <br />
               Seg–Sáb · 8h às 18h
             </address>
@@ -760,10 +760,10 @@ function App() {
           </div>
         </div>
         <a className="footer-wordmark" href="#top" aria-label="Empresa x, voltar ao topo" translate="no">
-          POLI<span>ART</span>
+          EMPR<span>ESA X</span>
         </a>
         <div className="footer-base">
-          <span>© 2026 Empresa x · JABOTICABAL — SP</span>
+          <span>© 2026 Empresa x · Cidade — SP</span>
           <a href="https://www.instagram.com/bms_trafego/" target="_blank" rel="noopener noreferrer">
             Design by BMS · @bms_trafego ↗
           </a>
